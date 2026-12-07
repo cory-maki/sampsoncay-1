@@ -1,0 +1,7 @@
+# Send extensionless URLs to the .html version (one URL format everywhere)
+/about    /about.html    301!
+/contact    /contact.html    301!
+/designing-nature-rosewood-partnership-exumas    /designing-nature-rosewood-partnership-exumas.html    301!
+/privacy    /privacy.html    301!
+/rosewood-exuma-development-environmental-impact    /rosewood-exuma-development-environmental-impact.html    301!
+/rosewood-exuma-economic-opportunity-bahamians    /rosewood-exuma-economic-opportunity-bahamians.html    301!
